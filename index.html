@@ -103,7 +103,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;margin-top:32px}
   <header>
  <div class="lang-sw">
       <button type="button" id="btnSv" class="lang-btn on" onclick="setLang('sv')">🇸🇪</button>
-      <button type="button" id="btnEn" class="lang-btn" onclick="setLang('en')">🇬🇧</button>
+      <button type="button" id="btnEn" class="lang-btn" onclick="setLang('en')">🏴󠁧󠁢󠁥󠁮󠁧󠁿</button>
     </div>
        <div class="badge" id="tBadge">🧶 100 % gratis · Offline · 13 språk</div>
     <h1>Nifels Nystan</h1>
@@ -163,30 +163,30 @@ footer{text-align:center;color:var(--mu);font-size:14px;margin-top:32px}
 
 
   <section class="card" style="margin-bottom:22px">
-    <h2>🤖 Fråga en AI om appen · Ask an AI</h2>
-    <p>Kopiera länken till handboken och klistra in i ChatGPT, Claude eller valfri AI för att få steg-för-steg-hjälp direkt:</p>
-    <div class="copy-box">
+    <h2 id="tAiH">🤖 Fråga en AI om appen</h2>
+    <p id="tAiP">Kopiera länken till handboken och klistra in i ChatGPT, Claude eller valfri AI för att få steg-för-steg-hjälp direkt:</p>
+    <div class="copy-box" id="boxSv">
       <input id="uSv" readonly value="https://raw.githubusercontent.com/nifelsnystan/nifelsnystan-guide/main/MANUAL-sv.md">
       <button type="button" onclick="cp('uSv',this)">Kopiera SV</button>
     </div>
-    <div class="copy-box">
+    <div class="copy-box" id="boxEn" style="display:none">
       <input id="uEn" readonly value="https://raw.githubusercontent.com/nifelsnystan/nifelsnystan-guide/main/MANUAL-en.md">
       <button type="button" onclick="cp('uEn',this)">Copy EN</button>
     </div>
   </section>
 
   <section class="card">
-    <h2>💬 Kontakt &amp; Community</h2>
-    <p>Har du idéer på nya funktioner, hittat en bugg eller vill visa vad du stickar?</p>
+        <h2 id="tContH">💬 Kontakt &amp; Community</h2>
+        <p id="tContP">Har du idéer på nya funktioner, hittat en bugg eller vill visa vad du stickar?</p>
     <div class="btns" style="justify-content:flex-start">
       <a class="btn" href="https://instagram.com/nifelsnystan" target="_blank" rel="noopener">📸 Instagram (@nifelsnystan)</a>
-      <a class="btn" href="https://github.com/nifelsnystan/nifelsnystan-guide/issues" target="_blank" rel="noopener">🐛 Rapportera fel / Förslag</a>
+      <a class="btn" id="tIss" href="https://github.com/nifelsnystan/nifelsnystan-guide/issues" target="_blank" rel="noopener">🐛 Rapportera fel / Förslag</a>
       <a class="btn" href="mailto:nifelsnystan@gmail.com">✉️ nifelsnystan@gmail.com</a>
     </div>
   </section>
 
   <footer>
-    Nifels Nystan · Gratis stickapp · <a href="https://github.com/nifelsnystan/nifelsnystan-guide">GitHub</a>
+    <span id="tFoot">Nifels Nystan · Gratis stickapp ·</span><a href="https://github.com/nifelsnystan/nifelsnystan-guide">GitHub</a>
   </footer>
 
 </div>
@@ -213,7 +213,17 @@ function cp(id,btn){
   document.getElementById('tFeatH').textContent=en?'✨ Everything in the app':'✨ Allt i appen';
   document.getElementById('featSv').style.display=en?'none':'';
   document.getElementById('featEn').style.display=en?'':'none';
+      document.getElementById('tAiH').textContent=en?'🤖 Ask an AI about the app':'🤖 Fråga en AI om appen';
+  document.getElementById('tAiP').textContent=en?'Copy the user guide link and paste it into ChatGPT, Claude, or any AI for instant step-by-step help:':'Kopiera länken till handboken och klistra in i ChatGPT, Claude eller valfri AI för att få steg-för-steg-hjälp direkt:';
+  document.getElementById('boxSv').style.display=en?'none':'';
+  document.getElementById('boxEn').style.display=en?'':'none';
+  document.getElementById('tContH').textContent=en?'💬 Contact & Community':'💬 Kontakt & Community';
+  document.getElementById('tContP').textContent=en?'Have ideas for new features, found a bug, or want to share what you are knitting?':'Har du idéer på nya funktioner, hittat en bugg eller vill visa vad du stickar?';
+  document.getElementById('tIss').textContent=en?'🐛 Report bug / Feature idea':'🐛 Rapportera fel / Förslag';
+  document.getElementById('tFoot').textContent=en?'Nifels Nystan · Free knitting app ·':'Nifels Nystan · Gratis stickapp ·';
+
 }
+  
 setLang((()=>{try{return localStorage.getItem('nn_web_lang')}catch(e){return null}})()==='en'?'en':'sv');
 
 </script>
