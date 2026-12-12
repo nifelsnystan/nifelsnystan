@@ -208,6 +208,7 @@ function cp(id,btn){
   document.getElementById('tSub').textContent=en?'Your complete knitting companion: draw charts, read PDF patterns, track rows, calculate gauge, design stripes, and organize leftover yarn.':'Din kompletta stickapp i mobilen: rita diagram, läs PDF-mönster, håll koll på varv, räkna stickfasthet, planera ränder och ha koll på restgarnerna.';
   document.getElementById('lnkPlay').textContent=en?'📲 Get it on Google Play':'📲 Ladda ner på Google Play';
   document.getElementById('lnkGuideTop').textContent=en?'📖 Read User Guide':'📖 Läs användarhandboken';
+    document.getElementById('lnkGuideTop').href=document.querySelector((en?'#secEn':'#secSv')+' a').href;
   document.getElementById('secSv').style.display=en?'none':'';
   document.getElementById('secEn').style.display=en?'':'none';
   document.getElementById('tFeatH').textContent=en?'✨ Everything in the app':'✨ Allt i appen';
