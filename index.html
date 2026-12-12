@@ -198,6 +198,24 @@ function cp(id,btn){
   const old=btn.textContent;btn.textContent='✓';
   setTimeout(()=>btn.textContent=old,1500);
 }
+  function setLang(l){
+  const en=l==='en';
+  try{localStorage.setItem('nn_web_lang',l)}catch(e){}
+  document.documentElement.lang=l;
+  document.getElementById('btnSv').classList.toggle('on',!en);
+  document.getElementById('btnEn').classList.toggle('on',en);
+  document.getElementById('tBadge').textContent=en?'🧶 100% free · Offline · 13 languages':'🧶 100 % gratis · Offline · 13 språk';
+  document.getElementById('tSub').textContent=en?'Your complete knitting companion: draw charts, read PDF patterns, track rows, calculate gauge, design stripes, and organize leftover yarn.':'Din kompletta stickapp i mobilen: rita diagram, läs PDF-mönster, håll koll på varv, räkna stickfasthet, planera ränder och ha koll på restgarnerna.';
+  document.getElementById('lnkPlay').textContent=en?'📲 Get it on Google Play':'📲 Ladda ner på Google Play';
+  document.getElementById('lnkGuideTop').textContent=en?'📖 Read User Guide':'📖 Läs användarhandboken';
+  document.getElementById('secSv').style.display=en?'none':'';
+  document.getElementById('secEn').style.display=en?'':'none';
+  document.getElementById('tFeatH').textContent=en?'✨ Everything in the app':'✨ Allt i appen';
+  document.getElementById('featSv').style.display=en?'none':'';
+  document.getElementById('featEn').style.display=en?'':'none';
+}
+setLang((()=>{try{return localStorage.getItem('nn_web_lang')}catch(e){return null}})()==='en'?'en':'sv');
+
 </script>
 </body>
 </html>
