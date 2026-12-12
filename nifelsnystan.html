@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nifels Nystan – Gratis stickapp &amp; användarhandbok</title>
+<meta name="description" content="En gratis stickapp på 13 språk: diagram, projekt, PDF-läsare, garnstash, randgenerator, stickfasthet och varvräknare.">
+<style>
+:root{
+  --bg:#faf7f2;
+  --card:#ffffff;
+  --fg:#231f20;
+  --mu:#665e5c;
+  --ac:#8B1E3F;
+  --ac2:#6f1631;
+  --bd:#e7dfd5;
+  --soft:#f3ece3;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,sans-serif;
+  background:var(--bg);
+  color:var(--fg);
+  line-height:1.6;
+}
+a{color:var(--ac);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:880px;margin:0 auto;padding:20px 16px 60px}
+header{
+  text-align:center;
+  padding:36px 20px 28px;
+  background:var(--card);
+  border:1px solid var(--bd);
+  border-radius:20px;
+  box-shadow:0 4px 20px rgba(0,0,0,.04);
+  margin-bottom:22px;
+}
+.badge{
+  display:inline-block;
+  background:var(--soft);
+  color:var(--ac);
+  font-weight:600;
+  font-size:13px;
+  padding:4px 12px;
+  border-radius:999px;
+  margin-bottom:10px;
+}
+h1{margin:6px 0 10px;font-size:clamp(28px,5vw,40px);color:var(--ac);letter-spacing:-.02em}
+.sub{max-width:640px;margin:0 auto 20px;color:var(--mu);font-size:16px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 18px;border-radius:12px;font-weight:600;font-size:15px;
+  border:1px solid var(--bd);background:var(--card);color:var(--fg);
+  transition:.15s;
+}
+.btn:hover{background:var(--soft);text-decoration:none}
+.btn.pri{background:var(--ac);color:#fff;border-color:var(--ac)}
+.btn.pri:hover{background:var(--ac2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-bottom:22px}
+.card{
+  background:var(--card);
+  border:1px solid var(--bd);
+  border-radius:16px;
+  padding:20px;
+}
+.card h2{margin:0 0 8px;font-size:19px;color:var(--ac)}
+.card p{margin:0 0 12px;color:var(--mu);font-size:15px}
+.links{display:flex;flex-direction:column;gap:8px}
+.pill-link{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:10px 14px;border-radius:10px;background:var(--bg);
+  border:1px solid var(--bd);font-weight:600;color:var(--fg);font-size:14px;
+}
+.pill-link:hover{background:var(--soft);text-decoration:none}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.feat{background:var(--bg);border:1px solid var(--bd);border-radius:12px;padding:14px}
+.feat b{display:block;margin-bottom:4px;color:var(--fg)}
+.feat span{font-size:14px;color:var(--mu)}
+.copy-box{
+  display:flex;gap:8px;align-items:center;background:var(--bg);
+  border:1px solid var(--bd);border-radius:10px;padding:8px 10px;margin-top:10px;
+}
+.copy-box input{
+  flex:1;border:0;background:transparent;font-size:13px;color:var(--fg);min-width:0;
+}
+.copy-box button{
+  background:var(--ac);color:#fff;border:0;border-radius:8px;
+  padding:6px 12px;font-weight:600;font-size:13px;cursor:pointer;
+}
+footer{text-align:center;color:var(--mu);font-size:14px;margin-top:32px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="badge">🧶 100 % gratis · Offline · 13 språk</div>
+    <h1>Nifels Nystan</h1>
+    <p class="sub">
+      Din kompletta stickapp i mobilen: rita diagram, läs PDF-mönster, håll koll på varv, räkna stickfasthet, planera ränder och ha koll på restgarnerna.<br>
+      <small>Your free knitting companion: charts, PDF reader, row counter, gauge &amp; stripe calculators, and yarn stash.</small>
+    </p>
+    <div class="btns">
+      <a class="btn pri" href="https://google.com" target="_blank" rel="noopener">📲 Ladda ner på Google Play</a>
+      <a class="btn" href="https://github.com" target="_blank" rel="noopener">🇸🇪 Läs handboken</a>
+      <a class="btn" href="https://github.com" target="_blank" rel="noopener">🇬🇧 Read User Guide</a>
+    </div>
+  </header>
+
+  <div class="grid">
+    <section class="card">
+      <h2>🇸🇪 Användarhandbok (Svenska)</h2>
+      <p>Läs hela handboken i en fil eller bläddra kapitel för kapitel.</p>
+      <div class="links">
+        <a class="pill-link" href="https://github.com" target="_blank" rel="noopener"><span>Hela handboken (MANUAL-sv.md)</span><span>→</span></a>
+        <a class="pill-link" href="https://github.com" target="_blank" rel="noopener"><span>Bläddra kapitel för kapitel</span><span>→</span></a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>🇬🇧 User Guide (English)</h2>
+      <p>Read the complete guide in one file or browse section by section.</p>
+      <div class="links">
+        <a class="pill-link" href="https://github.com" target="_blank" rel="noopener"><span>Whole guide (MANUAL-en.md)</span><span>→</span></a>
+        <a class="pill-link" href="https://github.com" target="_blank" rel="noopener"><span>Browse section by section</span><span>→</span></a>
+      </div>
+    </section>
+  </div>
+
+  <section class="card" style="margin-bottom:22px">
+    <h2>✨ Allt i appen · Features</h2>
+    <div class="features">
+      <div class="feat"><b>📐 Diagram &amp; Flerfärg</b><span>Rita egna diagram, läs in från bild/PDF, spegla, rotera och förhandsgranska som stickade maskor.</span></div>
+      <div class="feat"><b>🔢 Smart Varvräknare</b><span>Följ diagrammet rad för rad med notiser, skärmlås och repeterande varvsekvenser.</span></div>
+      <div class="feat"><b>📄 Mönster-PDF</b><span>Öppna dina PDF-mönster direkt i projektet med zoom och anteckningar.</span></div>
+      <div class="feat"><b>📏 Stickfasthet &amp; Måttband</b><span>Räkna om maskor, varv och mönsterstorlekar – plus kalibrerat måttband och stickmätare på skärmen.</span></div>
+      <div class="feat"><b>🎨 Garnstash &amp; Randgenerator</b><span>Spara restnystan och generera klassiska, slumpade, Fibonacci- eller restgarnsränder.</span></div>
+      <div class="feat"><b>🐔 Yarn Chicken</b><span>Räkna ut om garnet räcker till slutet – eller spela minispelet Yarn Chicken medan du väntar!</span></div>
+    </div>
+  </section>
+
+  <section class="card" style="margin-bottom:22px">
+    <h2>🤖 Fråga en AI om appen · Ask an AI</h2>
+    <p>Kopiera länken till handboken och klistra in i ChatGPT, Claude eller valfri AI för att få steg-för-steg-hjälp direkt:</p>
+    <div class="copy-box">
+      <input id="uSv" readonly value="https://githubusercontent.com">
+      <button type="button" onclick="cp('uSv',this)">Kopiera SV</button>
+    </div>
+    <div class="copy-box">
+      <input id="uEn" readonly value="https://githubusercontent.com">
+      <button type="button" onclick="cp('uEn',this)">Copy EN</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>💬 Kontakt &amp; Community</h2>
+    <p>Har du idéer på nya funktioner, hittat en bugg eller vill visa vad du stickar?</p>
+    <div class="btns" style="justify-content:flex-start">
+      <a class="btn" href="https://instagram.com" target="_blank" rel="noopener">📸 Instagram (@nifelsnystan)</a>
+      <a class="btn" href="https://github.com" target="_blank" rel="noopener">🐛 Rapportera fel / Förslag</a>
+      <a class="btn" href="mailto:nifelsnystan@gmail.com">✉️ nifelsnystan@gmail.com</a>
+    </div>
+  </section>
+
+  <footer>
+    Nifels Nystan · Gratis stickapp · <a href="https://github.com">GitHub</a>
+  </footer>
+
+</div>
+<script>
+function cp(id,btn){
+  const el=document.getElementById(id);
+  el.select();el.setSelectionRange(0,999);
+  navigator.clipboard?.writeText(el.value);
+  const old=btn.textContent;btn.textContent='✓';
+  setTimeout(()=>btn.textContent=old,1500);
+}
+</script>
+</body>
+</html>
