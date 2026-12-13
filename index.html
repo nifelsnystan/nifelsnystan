@@ -108,7 +108,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;margin-top:32px}
        <div class="badge" id="tBadge">🧶 100 % gratis · Offline · 13 språk</div>
     <h1>Nifels Nystan</h1>
     <p class="sub" id="tSub">Din kompletta stickapp i mobilen: rita diagram, läs PDF-mönster, håll koll på varv, räkna stickfasthet, planera ränder och ha koll på restgarnerna.</p>
-       <img src="nn1.jpg" alt="Nifels Nystan – Stickapp i mobilen" style="width:100%;max-width:760px;height:auto;border-radius:14px;margin:0 auto 20px;display:block;border:1px solid var(--bd)">
+       <img id="heroImg" src="nn1.jpg" alt="Nifels Nystan – Stickapp i mobilen" style="width:100%;max-width:760px;height:auto;border-radius:14px;margin:0 auto 20px;display:block;border:1px solid var(--bd)">
     <div class="btns">
       <a class="btn pri" id="lnkPlay" href="https://play.google.com/store/apps/details?id=com.nifelsnystan.app" target="_blank" rel="noopener">📲 Ladda ner på Google Play</a>
       <a class="btn" id="lnkGuideTop" href="https://nifelsnystan.github.io/nifelsnystan-guide/" target="_blank" rel="noopener">📖 Läs användarhandboken</a>
@@ -223,7 +223,7 @@ function cp(id,btn){
   document.getElementById('tContP').textContent=en?'Have ideas for new features, found a bug, or want to share what you are knitting?':'Har du idéer på nya funktioner, hittat en bugg eller vill visa vad du stickar?';
   document.getElementById('tIss').textContent=en?'🐛 Report bug / Feature idea':'🐛 Rapportera fel / Förslag';
   document.getElementById('tFoot').textContent=en?'Nifels Nystan · Free knitting app ·':'Nifels Nystan · Gratis stickapp ·';
-
+  document.getElementById('heroImg').src=en?'nn-en1.jpg':'nn1.jpg';
 }
   
 setLang((()=>{try{return localStorage.getItem('nn_web_lang')}catch(e){return null}})()==='en'?'en':'sv');
