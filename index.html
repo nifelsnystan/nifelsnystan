@@ -117,6 +117,8 @@ footer{text-align:center;color:var(--mu);font-size:14px;margin-top:32px}
     <div class="btns">
       <a class="btn pri" id="lnkPlay" href="https://play.google.com/store/apps/details?id=com.nifelsnystan.app" target="_blank" rel="noopener">📲 Ladda ner på Google Play</a>
       <a class="btn" id="lnkGuideTop" href="https://nifelsnystan.github.io/nifelsnystan-guide/" target="_blank" rel="noopener">📖 Läs användarhandboken</a>
+ <!-- <a class="btn" id="lnkPwa" href="https://github.io" target="_blank" rel="noopener">🌐 Öppna i webbläsaren</a> -->
+
     </div>
 
   </header>
@@ -230,6 +232,7 @@ function cp(id,btn){
   document.getElementById('tFoot').textContent=en?'Nifels Nystan · Free knitting app ·':'Nifels Nystan · Gratis stickapp ·';
   document.getElementById('heroImg').src=en?'nn-en1.jpg':'nn1.jpg';
   document.getElementById('tH1').textContent=en?'Nifels Nystan – Free knitting app':'Nifels Nystan – Gratis stickapp';
+  if(document.getElementById('lnkPwa'))document.getElementById('lnkPwa').textContent=en?'🌐 Open in browser':'🌐 Öppna i webbläsaren';
 
   }
   
