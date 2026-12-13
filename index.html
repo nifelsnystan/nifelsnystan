@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nifels Nystan – Gratis stickapp &amp; användarhandbok</title>
 <meta name="description" content="En gratis stickapp på 13 språk: diagram, projekt, PDF-läsare, garnstash, randgenerator, stickfasthet och varvräknare.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧶</text></svg>">
+<meta property="og:title" content="Nifels Nystan – Gratis stickapp">
+<meta property="og:description" content="Din kompletta stickapp i mobilen: diagram, PDF-mönster med radmarkörer, varvräknare, stickfasthet och garnstash.">
+<meta property="og:image" content="nn1.jpg">
+  
 <style>
 :root{
   --bg:#faf7f2;
@@ -106,7 +111,7 @@ footer{text-align:center;color:var(--mu);font-size:14px;margin-top:32px}
      <button type="button" id="btnEn" class="lang-btn" aria-label="English" title="English" onclick="setLang('en')"><svg width="22" height="15" viewBox="0 0 22 15" style="border-radius:2px;border:1px solid #ddd"><rect width="22" height="15" fill="#fff"/><path d="M9.5 0h3v15h-3zM0 6h22v3H0z" fill="#ce1124"/></svg></button>
     </div>
        <div class="badge" id="tBadge">🧶 100 % gratis · Offline · 13 språk</div>
-    <h1>Nifels Nystan</h1>
+    <h1 id="tH1">Nifels Nystan – Gratis stickapp</h1>
     <p class="sub" id="tSub">Din kompletta stickapp i mobilen: rita diagram, läs PDF-mönster, håll koll på varv, räkna stickfasthet, planera ränder och ha koll på restgarnerna.</p>
        <img id="heroImg" src="nn1.jpg" alt="Nifels Nystan – Stickapp i mobilen" style="width:100%;max-width:760px;height:auto;border-radius:14px;margin:0 auto 20px;display:block;border:1px solid var(--bd)">
     <div class="btns">
@@ -224,7 +229,9 @@ function cp(id,btn){
   document.getElementById('tIss').textContent=en?'🐛 Report bug / Feature idea':'🐛 Rapportera fel / Förslag';
   document.getElementById('tFoot').textContent=en?'Nifels Nystan · Free knitting app ·':'Nifels Nystan · Gratis stickapp ·';
   document.getElementById('heroImg').src=en?'nn-en1.jpg':'nn1.jpg';
-}
+  document.getElementById('tH1').textContent=en?'Nifels Nystan – Free knitting app':'Nifels Nystan – Gratis stickapp';
+
+  }
   
 setLang((()=>{try{return localStorage.getItem('nn_web_lang')}catch(e){return null}})()==='en'?'en':'sv');
 
